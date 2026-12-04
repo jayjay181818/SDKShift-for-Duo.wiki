@@ -1,8 +1,11 @@
-# SDKShift for Duo
+# SDKShift for Duo wiki
 
-Documentation for the 2.0 release is maintained in this fork.
+SDKShift modifies mutable LaunchServices SDK tags and records scanner-observed SDK history locally. Version **2.0.0** starts from upstream 1.0.2.
 
-- [Versioned documentation](https://github.com/jayjay181818/SDKShift-for-Duo/tree/main/docs/wiki)
-- [Changelog](https://github.com/jayjay181818/SDKShift-for-Duo/blob/main/CHANGELOG.md)
+- [Usage and recovery](Usage-and-recovery)
+- [Statistics and exports](Statistics-and-exports)
+- [Background collection](Background-collection)
+- [Building and signing](Building-and-signing)
+- [Privacy](Privacy)
 
-The wiki covers statistics, graph inspection, background collection, exports, signing, privacy and recovery. Screenshots use synthetic simulator data.
+The versioned pages under `docs/wiki` are the reviewable source for this wiki. See the repository changelog and release notes for the baseline and PR history. Sample screenshots show synthetic data, never a maintainer's installed apps.
